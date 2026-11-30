@@ -8,7 +8,7 @@ if [ -z "$SHA" ]; then
 fi
 
 # Thay <owner>/<repo> bằng tên repo viết thường trên GitHub (hoặc truyền qua biến môi trường IMAGE_REPO)
-IMAGE_REPO="${IMAGE_REPO:-ghcr.io/<owner>/<repo>}"
+IMAGE_REPO="${IMAGE_REPO:-ghcr.io/vuhailinh-24021547/hk1_2627_int3505e_1}"
 CONTAINER_NAME="${CONTAINER_NAME:-flask-api}"
 PORT="${PORT:-8000}"
 HEALTH_URL="http://127.0.0.1:${PORT}/healthz"
