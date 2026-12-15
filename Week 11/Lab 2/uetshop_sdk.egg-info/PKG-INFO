@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: uetshop-sdk
+Version: 0.1.0
+Summary: Python SDK wrapper for UetShop Flask API with retry and typed errors
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.28.0
+
+# uetshop-sdk
+
+Python SDK đóng gói UetShop Flask API với:
+- **Wrapper**: ẩn chi tiết HTTP/URL (`pricing()`, `usage()`).
+- **Retry**: tự động retry với exponential backoff cho `429` và `5xx` (không retry `4xx`).
+- **Typed Error**: ném `APIError(code, message, status)`.
+
+## Cài đặt
+
+```bash
+pip install -e .
+```
+
+## Quickstart
+
+```python
+from uetshop_sdk import APIError, UetShopClient
+
+c = UetShopClient(api_key="sk_test_123")
+try:
+    print(c.pricing())
+except APIError as e:
+    print(e.status, e.code)
+```
+
+## Chạy kiểm thử
+
+```bash
+pytest -q tests/
+```
