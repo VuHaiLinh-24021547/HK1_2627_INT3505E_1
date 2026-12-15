@@ -13,3 +13,9 @@
 * ![05](img/lab2_test.png)
 
 # Lab 3
+* Pricing
+* ![06](img/lab3_pricing.png)
+* Post order
+* ![07](img/lab3_post_order.png)
+* Metric
+* ![08](img/lab3_metric.png)
